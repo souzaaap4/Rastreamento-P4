@@ -1,0 +1,11 @@
+
+# Segurança e artefatos (padronização P4 2026-07)
+api/config.php
+api/.rate-limit/
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
